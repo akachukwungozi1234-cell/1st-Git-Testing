@@ -1,0 +1,14 @@
+
+*{ background-color: antiquewhite;}
+.heading{
+    background-color: brown;
+    color: beige;
+    font-size: medium;
+}
+
+.list{
+    background-color:  blue;
+    font-size: larger;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    stroke: orange;
+}
