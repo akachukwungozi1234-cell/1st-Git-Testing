@@ -1,14 +1,41 @@
 
 *{ background-color: antiquewhite;}
 .heading{
-    background-color: brown;
-    color: beige;
+    background-color: rgb(228, 10, 10);
+    color: rgb(101, 74, 6);
     font-size: medium;
+    text-decoration: solid;
+    font-style: normal;
+    
+}
+.links{
+    display: flex;
+    gap: 20px;
+    font-size: large;
+    list-style: None;
+    justify-content: flex-end;
+    padding: 0px;
+    padding: 5px 10px;
+    margin-bottom: 5px;
+    color: blueviolet;
+
+}
+.image{
+    width: 100%;
+    height: auto;
+    outline: 10px;
 }
 
 .list{
-    background-color:  blue;
-    font-size: larger;
+    
+    display: inline-block;
+    padding: 5px 10px;
+    font-size: x-large;
     font-family: Verdana, Geneva, Tahoma, sans-serif;
-    stroke: orange;
+    
+}
+.text{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: larger;
+    font-style: italic;
 }
